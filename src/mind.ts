@@ -107,7 +107,7 @@ export function clientResolver(options: MindPluginOptions = {}) {
         source: '@astramindapp/genkit',
         status: 'INVALID_ARGUMENT',
         message:
-          'MIND API key missing: pass mind({ apiKey }), set MIND_API_KEY, or put "mindApiKey" in the request context. Create a key at https://m-i-n-d.ai/developer',
+          'MIND API key missing: pass mind({ apiKey }), set MIND_API_KEY, or put "mindApiKey" in the request context. Create a key at https://docs.m-i-n-d.ai',
       });
     }
     cached = new MindClient({ ...options, apiKey, baseUrl: options.baseUrl ?? env('MIND_BASE_URL') });

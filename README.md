@@ -117,7 +117,7 @@ The retriever and indexer use the plugin's key. For a per-user retriever, create
 
 ## Links
 
-- MIND developer docs and API keys: [m-i-n-d.ai/developer](https://m-i-n-d.ai/developer)
+- MIND developer docs and API keys: [docs.m-i-n-d.ai](https://docs.m-i-n-d.ai)
 - Genkit plugin docs: [genkit.dev](https://genkit.dev)
 - MIND MCP server, for Genkit's MCP support: [@astramindapp/mcp-server](https://www.npmjs.com/package/@astramindapp/mcp-server)
 - MIND for the Vercel AI SDK: [@astramindapp/ai-sdk](https://www.npmjs.com/package/@astramindapp/ai-sdk)
